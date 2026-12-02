@@ -1,0 +1,9 @@
+# one company per line; lines starting with # are ignored
+PEMEX
+Volaris
+Grupo Elektra
+Coppel
+Distribuidora Omega S.A.
+Deaccero
+Acme Widgets SA de CV
+KOF

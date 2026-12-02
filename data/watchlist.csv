@@ -1,0 +1,189 @@
+﻿watchlist_id,client_name,ClientId,flag_type,severity,flag_date,resolved_date,status,notes
+WL-0001,Petróleos Mexicanos,FNRC712719PIK,sancion_regulatoria,crítico,30/03/2020,,activo,Sujeto a sanciones internacionales y restricciones de financiamiento. Revisar con área legal antes de emitir.
+WL-0002,PEMEX,FAMS000002A1,riesgo_crediticio,alto,19/05/2019,,activo,Calificación crediticia degradada a grado especulativo. Historial de pagos irregular en primas 2022-2023.
+WL-0003,Aerovías de México S.A. de C.V.,FAMS000003A1,riesgo_crediticio,alto,10/12/2020,01/10/2021,resuelto,Empresa en proceso de reestructura financiera (2020-2021). Situación regularizada en 2022.
+WL-0004,Grupo Elektra S.A.B. de C.V.,WSKU772009QAT,litigio_activo,alto,16/06/2021,,activo,"Litigios fiscales pendientes con el SAT por importes superiores a MXN 1,000 millones."
+WL-0005,TV Azteca S.A.B. de C.V.,FAMS000005A1,sancion_regulatoria,medio,03/05/2023,,activo,Observaciones del IFT por incumplimientos en obligaciones de cobertura. Monitorear renovaciones.
+WL-0006,Controladora Vuela Compañía de Aviación S.A.B. de C.V.,GLHZ273676BKQ,litigio_activo,medio,17/10/2020,12/08/2022,resuelto,Demanda colectiva de pasajeros resuelta en 2023. Sin impacto activo.
+WL-0007,Banco Azteca S.A. Institución de Banca Múltiple,FAMS000007A1,investigacion_fraude,alto,30/03/2023,16/04/2024,resuelto,Investigación de la CNBV por operaciones inusuales en 2021. Caso cerrado sin sanción formal.
+WL-0008,Grupo Modelo S.A.B. de C.V.,FAMS000008A1,persona_politicamente_expuesta,medio,19/11/2019,,activo,Miembro del consejo de administración identificado como PEP. Requiere aprobación de compliance.
+WL-0009,Coppel S.A. de C.V.,FAMS000009A1,pago_incumplido,medio,09/10/2019,11/02/2021,resuelto,Retraso en pago de prima en póliza de flotilla 2022. Regularizado en 60 días.
+WL-0010,Deacero S.A.P.I. de C.V.,FBJE38215005G,riesgo_crediticio,alto,30/05/2020,,activo,Deterioro en indicadores financieros. Cobertura de deuda por debajo de covenants acordados.
+WL-0011,SuKarne S.A. de C.V.,FAMS000011A1,investigacion_fraude,medio,03/07/2024,,activo,Investigación por presunto subfacturación en exportaciones. Proceso en curso ante PRODECON.
+WL-0012,Jabalí S.A. de C.V.,HYSH7261280YW,pago_incumplido,alto,15/04/2024,,activo,Dos primas vencidas sin pago. Pólizas suspendidas. No renovar sin liquidación de adeudo.
+WL-0013,Grupo Norteña S.A.,NFIL759135M6A,riesgo_crediticio,bajo,11/08/2021,,activo,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0014,Comercializadora Nacional SA de CV,HLME0052483RX,riesgo_crediticio,alto,06/07/2021,,activo,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0015,Inmobiliaria Herrera S.C.,DZQQ505096D1B,riesgo_crediticio,alto,17/10/2023,05/10/2024,resuelto,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0016,Desarrollos Fuentes S.A.,RMJT822440HCU,litigio_activo,medio,04/11/2023,02/01/2025,resuelto,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0017,Distribuidora Azteca S.A. de C.V.,BMNJ047381O49,persona_politicamente_expuesta,medio,28/10/2024,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0018,Constructora Ramírez S.A. de C.V.,VFUM717585QS4,litigio_activo,medio,26/06/2021,,activo,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0019,Agroindustrias Ramírez S.C.,NOPL793251TNR,pago_incumplido,crítico,09/06/2019,,activo,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0020,Transportes Castillo S.A.P.I. de C.V.,EOPU956416RGW,pago_incumplido,crítico,15/12/2022,,activo,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0021,Inmobiliaria Nacional S.A.,ZVZS187127SXL,sancion_regulatoria,alto,09/06/2024,,activo,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0022,Tecnologías Nova S.A.P.I. de C.V.,HOJO288766E3X,sancion_regulatoria,crítico,04/04/2019,,activo,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0023,Soluciones Sigma S.A.P.I. de C.V.,HKGW379284HPX,investigacion_fraude,alto,28/07/2024,,activo,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0024,Constructora Capitalina S.A. de C.V.,WYHT548919OIP,pago_incumplido,medio,03/06/2024,25/06/2025,resuelto,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0025,Servicios Azteca S.C.,TWWR1527074FT,litigio_activo,medio,26/04/2024,13/04/2026,resuelto,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0026,Productos Lagunera S.A.P.I. de C.V.,YEZG340662Z6Z,investigacion_fraude,crítico,24/02/2023,,activo,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0027,Agroindustrias Mexica S. de R.L. de C.V.,QCBZ696158RBA,investigacion_fraude,crítico,14/10/2021,22/02/2023,resuelto,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0028,Transportes Apex S. de R.L. de C.V.,KIOL139412A1M,investigacion_fraude,crítico,16/09/2022,,activo,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0029,Transportes Norteña S.A.,EMRO179091TZW,persona_politicamente_expuesta,alto,25/07/2019,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0030,Soluciones Omega S. de R.L. de C.V.,INYI6331267PB,riesgo_crediticio,medio,23/07/2023,,activo,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0031,Industrias Continental S. de R.L. de C.V.,OERN378510QRF,litigio_activo,medio,23/12/2024,,activo,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0032,Industrias Hidalgo S.A. de C.V.,UYNI073871ASQ,riesgo_crediticio,medio,22/10/2022,16/07/2023,resuelto,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0033,Agroindustrias Central S.A. de C.V.,GYUX010784ZIM,riesgo_crediticio,alto,04/11/2024,,activo,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0034,Productos Fuentes S.C.,UCIE888444S0R,persona_politicamente_expuesta,medio,06/01/2023,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0035,Corporativo Ramírez S.A.,FHOT539541RKO,persona_politicamente_expuesta,medio,08/07/2024,21/07/2025,resuelto,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0036,Corporativo Beta S.A.,PFOH489732BUY,investigacion_fraude,crítico,11/04/2022,,activo,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0037,Productos Veracruzana S. de R.L. de C.V.,WSNW650967V2N,litigio_activo,medio,02/04/2021,18/03/2022,resuelto,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0038,Agroindustrias Central S. de R.L. de C.V.,MOVI188859L67,investigacion_fraude,alto,02/10/2020,23/02/2022,resuelto,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0039,Comercializadora Domínguez S. de R.L. de C.V.,PRJH898974AK2,investigacion_fraude,alto,11/05/2021,,activo,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0040,Agroindustrias Nacional S. de R.L. de C.V.,LTDQ6286584WB,pago_incumplido,medio,16/03/2019,,activo,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0041,Servicios Regiomontana S. de R.L. de C.V.,ISOG911511HTE,sancion_regulatoria,crítico,10/12/2024,,activo,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0042,Servicios Capitalina S.A.,RLSH993768Q8O,litigio_activo,medio,12/07/2021,,activo,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0043,Distribuidora Tapatía S.A. de C.V.,ZQBE416023VSK,riesgo_crediticio,medio,23/11/2020,,activo,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0044,Servicios Torres S. de R.L. de C.V.,JRNY426580A2K,litigio_activo,medio,22/07/2022,07/01/2024,resuelto,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0045,Tecnologías Sigma S.A.P.I. de C.V.,GSUZ330824W1H,persona_politicamente_expuesta,bajo,07/04/2019,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0046,Industrias Mexica S. de R.L. de C.V.,NUFA6818925ES,persona_politicamente_expuesta,medio,25/02/2024,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0047,Inversiones Dominguez S.A. de C.V.,TQKF1187821NK,pago_incumplido,alto,20/02/2024,,activo,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0048,Grupo Pro S.C.,DZFI554926OTA,litigio_activo,medio,11/12/2022,,activo,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0049,Inmobiliaria Regiomontana S.A.P.I. de C.V.,NGAP153990VY3,sancion_regulatoria,alto,27/05/2022,,activo,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0050,Comercializadora Nova S.A.P.I. de C.V.,BGTM9389221KY,persona_politicamente_expuesta,medio,11/11/2019,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0051,Grupo Torres S.C.,ASAF2715633UW,sancion_regulatoria,crítico,23/09/2020,07/02/2021,resuelto,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0052,Corporativo Atlántico S.A.P.I. de C.V.,HJTH209948972,investigacion_fraude,crítico,05/06/2023,03/09/2024,resuelto,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0053,Corporativo Omega S.A.P.I. de C.V.,NMBS737830E7L,persona_politicamente_expuesta,bajo,05/06/2023,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0054,Industrias Domínguez S.A.,LSPW807966XN3,persona_politicamente_expuesta,alto,26/04/2021,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0055,Servicios Herrera S.A.P.I. de C.V.,JFGL884080XBN,sancion_regulatoria,alto,15/01/2022,02/08/2023,resuelto,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0056,Servicios Capitalina SRL,WFHY092458KUI,persona_politicamente_expuesta,bajo,20/11/2020,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0057,Grupo Gutiérrez S.A.P.I. de C.V.,BGXS731711U7A,investigacion_fraude,alto,26/04/2023,14/09/2024,resuelto,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0058,Industrias Pacífico S.C.,ZZWP802840I9U,riesgo_crediticio,bajo,17/10/2023,,activo,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0059,Corporativo Rios S. de R.L. de C.V.,DPFT38504550Y,pago_incumplido,alto,22/01/2019,14/01/2020,resuelto,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0060,Inversiones Nova S.A.,AMVV176328HX5,sancion_regulatoria,medio,07/08/2023,,activo,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0061,Industrias Herrera S.C.,QWOV895388DDR,persona_politicamente_expuesta,bajo,31/10/2021,28/03/2022,resuelto,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0062,Servicios Ríos S. de R.L. de C.V.,OQYT066713W6I,sancion_regulatoria,medio,05/05/2019,,activo,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0063,Corporativo Continental S.A. de C.V.,KMOO691743VTT,persona_politicamente_expuesta,bajo,30/11/2022,26/05/2023,resuelto,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0064,Corporativo Sigma S. de R.L. de C.V.,BEHT521669SRC,riesgo_crediticio,alto,24/05/2020,18/11/2020,resuelto,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0065,Transportes Hidalgo S.A.,VGUD747079BHT,sancion_regulatoria,medio,07/11/2022,,activo,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0066,Servicios Ramírez S.C.,OKZN10592320Q,investigacion_fraude,alto,08/02/2024,27/11/2025,resuelto,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0067,Desarrollos Mendoza S.A.P.I. de C.V.,EKJA797127ZTS,pago_incumplido,crítico,11/08/2020,,activo,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0068,Constructora Guerrero S.A. de C.V.,ACCT725501ZEO,sancion_regulatoria,medio,26/12/2021,,activo,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0069,Inversiones Atlántico S.C.,FXOX202127W6I,persona_politicamente_expuesta,alto,15/06/2021,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0070,Constructora Omega S.A. de C.V.,TFOL799771UPE,investigacion_fraude,alto,23/10/2022,,activo,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0071,Grupo Nacional S. de R.L. de C.V.,JBDY626762FYK,riesgo_crediticio,bajo,14/03/2024,,activo,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0072,Constructora Sigma S.A.,HJDV133257A7Q,litigio_activo,medio,04/10/2020,31/01/2022,resuelto,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0073,INDUSTRIAS CAPITALINA S.A.,WDMK78562066A,investigacion_fraude,alto,18/12/2021,17/06/2022,resuelto,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0074,Industrias Guerrero S.A.,XPTJ068377WNP,investigacion_fraude,alto,20/05/2019,02/03/2020,resuelto,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0075,Inversiones Continental S.A.,ASEC665860LK6,riesgo_crediticio,alto,07/07/2022,,activo,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0076,Agroindustrias Bajío S.A.P.I. de C.V.,GHID575588V4W,pago_incumplido,medio,24/12/2020,09/04/2021,resuelto,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0077,Agroindustrias Guerrero S.A.P.I. de C.V.,KFTN5987291IV,pago_incumplido,alto,10/04/2019,06/08/2020,resuelto,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0078,Transportes Veracruzana S.A.P.I. de C.V.,YJNK383414MBY,persona_politicamente_expuesta,alto,08/09/2023,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0079,Servicios Vargas S.A. de C.V.,AVJB0697625XB,litigio_activo,medio,22/08/2021,,activo,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0080,Distribuidora Mendoza S. de R.L. de C.V.,ZGFC912838RPB,persona_politicamente_expuesta,bajo,16/03/2024,13/08/2025,resuelto,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0081,Constructora Herrera S.A.,ZXZY759258UGW,pago_incumplido,alto,16/12/2024,,activo,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0082,Tecnologías Azteca S.A.,GKGY368734SEQ,riesgo_crediticio,medio,10/05/2024,19/02/2025,resuelto,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0083,Corporativo Veracruzana S.A.,BEZL383476DME,litigio_activo,medio,28/10/2024,,activo,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0084,Agroindustrias Ríos S.A. de C.V.,TOTI948498EQC,pago_incumplido,alto,31/12/2022,22/08/2023,resuelto,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0085,Tecnologías Mendoza S.A.P.I. de C.V.,QPTX038857F4S,pago_incumplido,alto,14/05/2024,,activo,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0086,Distribuidora Pro S.A.,SDKL122253JA1,persona_politicamente_expuesta,bajo,11/11/2024,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0087,Productos Delta S. de R.L. de C.V.,GYSZ766962H5Z,persona_politicamente_expuesta,bajo,17/12/2024,19/04/2026,resuelto,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0088,Agroindustrias Norteña S.A. de C.V.,SIHB1828957V5,persona_politicamente_expuesta,alto,24/09/2021,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0089,BITAL SA,ENCZ1414174YW,litigio_activo,medio,15/04/2021,,activo,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0090,Inversiones Mexica S.C.,MSBQ3970064AV,pago_incumplido,alto,20/05/2022,09/11/2023,resuelto,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0091,Distribuidora Lagunera S.A.P.I. de C.V.,UEAM1703960H5,persona_politicamente_expuesta,medio,20/12/2019,28/04/2020,resuelto,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0092,Tecnologías Alfa S.A.,FCZO124693E1E,persona_politicamente_expuesta,alto,14/02/2023,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0093,Constructora Lagunera S. de R.L. de C.V.,LGLE96331845V,investigacion_fraude,crítico,16/12/2021,05/06/2022,resuelto,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0094,Servicios Hidalgo S.A.P.I. de C.V.,YAIZ606122H7D,sancion_regulatoria,crítico,23/05/2024,,activo,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0095,Agroindustrias Nacional S.A.,LFQI210318I79,sancion_regulatoria,crítico,26/02/2019,22/11/2019,resuelto,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0096,Desarrollos Azteca S.A. de C.V.,AEAJ216886W7P,persona_politicamente_expuesta,medio,18/03/2021,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0097,Inversiones Frontera S.A.P.I. de C.V.,RBAX457570A1E,sancion_regulatoria,alto,22/10/2019,26/06/2020,resuelto,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0098,Desarrollos Guerrero S.C.,ZBWT384161UZM,pago_incumplido,crítico,07/01/2023,,activo,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0099,Inmobiliaria Nova S.A.,WJSX680394E74,sancion_regulatoria,crítico,28/06/2023,17/02/2025,resuelto,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0100,Servicios Pacífico S.A.P.I. de C.V.,MPDG734787246,riesgo_crediticio,bajo,28/04/2024,,activo,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0101,Desarrollos Tapatía S.C.,BBDZ754248P2H,sancion_regulatoria,medio,27/06/2019,,activo,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0102,Agroindustrias Pro S. de R.L. de C.V.,FGWC160280I80,pago_incumplido,alto,26/10/2024,12/02/2025,resuelto,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0103,Inmobiliaria Mendoza S.A.,PZKJ011176O6W,litigio_activo,medio,28/01/2022,,activo,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0104,Constructora Beta S. de R.L. de C.V.,KMKE977149O9S,pago_incumplido,alto,12/09/2023,,activo,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0105,Industrias Veracruzana S.A. de C.V.,WKPW391839XPP,pago_incumplido,alto,10/12/2024,,activo,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0106,Productos Potosina S.A. de C.V.,VXSR98665306I,investigacion_fraude,crítico,05/03/2021,,activo,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0107,Comercializadora Veracruzana S.A.P.I. de C.V.,VJPE580685921,sancion_regulatoria,medio,13/01/2024,02/11/2025,resuelto,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0108,Servicios Bajío S.A. de C.V.,OOYH305434S00,pago_incumplido,alto,31/08/2022,21/01/2024,resuelto,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0109,Comercializadora Regiomontana S.A. de C.V.,PVQT503005L7N,pago_incumplido,crítico,28/02/2021,,activo,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0110,Industrias Tapatía S. de R.L. de C.V.,JVNB983382ORZ,litigio_activo,alto,17/12/2019,21/11/2021,resuelto,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0111,Inversiones Tapatía S.A.P.I. de C.V.,ORUS158800CZM,persona_politicamente_expuesta,medio,01/07/2022,15/01/2023,resuelto,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0112,Desarrollos Prime S. de R.L. de C.V.,BZUH712288UM1,litigio_activo,medio,27/02/2022,,activo,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0113,Industrias Alfa S.A.,VSKG266595SLV,persona_politicamente_expuesta,bajo,13/01/2023,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0114,Inversiones Lagunera S. de R.L. de C.V.,TRGB601910MYJ,persona_politicamente_expuesta,bajo,19/11/2020,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0115,Distribuidora Capitalina SACV,WAQZ888531P0Y,riesgo_crediticio,alto,21/03/2021,,activo,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0116,Transportes Delta S.A.P.I. de C.V.,IGBZ9564386GW,litigio_activo,medio,11/11/2022,,activo,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0117,Soluciones Atlántico S.A.P.I. de C.V.,FDVL704923SHO,investigacion_fraude,alto,15/02/2021,16/04/2022,resuelto,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0118,Inversiones Regiomontana S.A.P.I. de C.V.,ZZJU489564OYB,persona_politicamente_expuesta,medio,06/04/2020,19/03/2022,resuelto,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0119,Inmobiliaria Gutiérrez S.A.P.I. de C.V.,TLFV714366OBY,sancion_regulatoria,alto,04/07/2023,,activo,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0120,Inversiones Regiomontana S. de R.L. de C.V.,LRVO867389NS6,investigacion_fraude,crítico,05/01/2021,,activo,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0121,Transportes Continental S.A.,ZEFJ150796LP2,persona_politicamente_expuesta,bajo,07/02/2023,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0122,Agroindustrias Sigma S.A.P.I. de C.V.,LPBE388826M2S,persona_politicamente_expuesta,bajo,24/04/2023,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0123,Transportes Continental S.C.,FROL775411V5B,riesgo_crediticio,medio,20/03/2024,18/02/2026,resuelto,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0124,Grupo Norteña S.A.P.I. de C.V.,HLDA536310LDW,riesgo_crediticio,alto,29/12/2024,,activo,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0125,Desarrollos Veracruzana S.A.,CSQC597360AHC,litigio_activo,medio,21/10/2024,15/12/2025,resuelto,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0126,Productos Frontera S.A.P.I. de C.V.,VTQV768348H98,riesgo_crediticio,alto,30/07/2023,16/01/2025,resuelto,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0127,Inmobiliaria Nova S.C.,CEHD180883XL7,sancion_regulatoria,alto,10/04/2023,,activo,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0128,Agroindustrias Federal SA,ENIW384208FWN,investigacion_fraude,alto,30/05/2022,17/02/2024,resuelto,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0129,Soluciones Frontera S.A. de C.V.,TQBM7452317UJ,persona_politicamente_expuesta,bajo,31/03/2023,30/03/2024,resuelto,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0130,Comercializadora Herrera S.C.,UJVW221666AA9,litigio_activo,medio,12/09/2022,,activo,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0131,Industrias Pacífico S.A.P.I. de C.V.,QNLR660187C3R,pago_incumplido,crítico,11/03/2022,,activo,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0132,Transportes Sigma S.A.,GXNL819621FL5,investigacion_fraude,alto,17/03/2023,21/04/2024,resuelto,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0133,Soluciones Nacional S.A.P.I. de C.V.,CCLT2719307PX,pago_incumplido,crítico,22/08/2020,,activo,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0134,Inmobiliaria Alfa S.A.,PZUA387864F31,pago_incumplido,medio,12/08/2022,,activo,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0135,Desarrollos Mendoza S.A.P.I. de C.V.,NYIN422333GJ9,litigio_activo,medio,13/11/2024,04/03/2025,resuelto,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0136,Inversiones Federal S.C.,EEBC2923056IU,riesgo_crediticio,alto,03/07/2020,,activo,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0137,Corporativo Nova S.A. de C.V.,DMFU783636V6M,persona_politicamente_expuesta,medio,08/01/2024,13/12/2024,resuelto,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0138,Transportes Mexica S.A.P.I. de C.V.,PJRY019741XB7,riesgo_crediticio,alto,12/06/2023,,activo,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0139,Constructora Norteña S.C.,WLTH1021064K5,pago_incumplido,medio,11/02/2024,16/06/2024,resuelto,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0140,Transportes Continental S. de R.L. de C.V.,BAJS919268QEU,persona_politicamente_expuesta,medio,19/01/2019,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0141,Constructora Continental S.A.,NBFO33608224D,litigio_activo,medio,14/04/2024,04/04/2026,resuelto,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0142,Agroindustrias Elite S.A.,DWJK145763WXA,investigacion_fraude,alto,21/01/2020,13/01/2022,resuelto,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0143,Agroindustrias Pro S. de R.L. de C.V.,MXYG441192R6W,riesgo_crediticio,alto,08/09/2019,21/08/2021,resuelto,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0144,Soluciones Potosina S.A. de C.V.,IGCH3756157B1,sancion_regulatoria,crítico,22/03/2023,26/01/2025,resuelto,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0145,Industrias Nacional S.A.P.I. de C.V.,UXVG9101401PT,litigio_activo,medio,30/09/2021,19/05/2022,resuelto,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0146,Tecnologías Atlántico S.C.,YTNL949685OVS,riesgo_crediticio,bajo,10/09/2021,,activo,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0147,Inversiones Domínguez S.C.,GIVK519701KSD,persona_politicamente_expuesta,bajo,12/11/2021,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0148,Distribuidora Regiomontana S.A.,HCIU821177VGL,riesgo_crediticio,bajo,06/05/2024,,activo,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0149,Grupo Pacífico S. de R.L. de C.V.,DHZY614823ITL,investigacion_fraude,crítico,27/11/2020,,activo,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0150,Desarrollos Frontera S.C.,SXQX066428IM6,pago_incumplido,crítico,16/03/2024,,activo,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0151,Comercializadora Norteña S.A.P.I. de C.V.,VLGL541258DG3,investigacion_fraude,crítico,18/09/2021,,activo,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0152,Productos Herrera S.A. de C.V.,ZIRA656367GEV,pago_incumplido,medio,27/01/2020,,activo,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0153,Inversiones Federal S.A.,AHOX365174MSB,litigio_activo,alto,09/06/2020,12/12/2021,resuelto,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0154,Distribuidora Frontera S. de R.L. de C.V.,KZFF8392198IA,investigacion_fraude,crítico,06/03/2019,13/02/2021,resuelto,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0155,Transportes Beta S.A.P.I. de C.V.,UJYZ6107528WA,riesgo_crediticio,medio,28/09/2021,,activo,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0156,Comercializadora Delta S.C.,IDHR3184431I8,sancion_regulatoria,crítico,28/01/2021,,activo,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0157,Corporativo Frontera S.A. de C.V.,LKKK546771YMX,investigacion_fraude,crítico,25/10/2023,,activo,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0158,Comercializadora Vargas S.A.P.I. de C.V.,IASU46566708W,investigacion_fraude,alto,06/10/2023,,activo,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0159,Distribuidora Domínguez S.A. de C.V.,HOLW606989B5I,persona_politicamente_expuesta,medio,11/01/2024,18/01/2025,resuelto,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0160,Comercializadora Alfa S.A.,BGKG403914RLI,investigacion_fraude,alto,14/04/2021,,activo,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0161,Desarrollos Nova S.C.,EFJX789113ME2,investigacion_fraude,alto,11/12/2019,04/09/2020,resuelto,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0162,Corporativo Fuentes S.A.,GIPW005816QZQ,investigacion_fraude,alto,21/04/2019,29/07/2019,resuelto,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0163,Tecnologías Nacional S.A.P.I. de C.V.,JZYH0148367QJ,investigacion_fraude,crítico,14/08/2019,04/01/2021,resuelto,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0164,Tecnologías Potosina S. de R.L. de C.V.,NTIO511048USZ,pago_incumplido,crítico,11/03/2021,21/08/2021,resuelto,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0165,Agroindustrias Bajío S.A.,LHYJ956832R0B,sancion_regulatoria,alto,01/10/2021,,activo,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0166,Grupo Torres S.A.,FNSX292999W05,riesgo_crediticio,bajo,17/10/2020,,activo,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0167,Inversiones Vargas S. de R.L. de C.V.,RJKU417844WNQ,investigacion_fraude,alto,08/01/2020,,activo,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0168,Alpek S.A.B. de C.V.,IHZL946669JF7,litigio_activo,alto,19/02/2022,,activo,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0169,Transportes Nova S.A. de C.V.,TRIQ924056IE1,riesgo_crediticio,alto,15/12/2023,08/03/2025,resuelto,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0170,Grupo Hidalgo S. de R.L. de C.V.,DVCI136820FTZ,pago_incumplido,crítico,10/10/2022,18/06/2023,resuelto,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0171,Constructora Azteca S.A.,LYEU7307526FB,investigacion_fraude,alto,05/12/2023,05/08/2024,resuelto,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0172,Corporativo Morelos S.A.P.I. de C.V.,VTAK025426R6P,sancion_regulatoria,alto,16/04/2023,24/10/2024,resuelto,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0173,Transportes Mexica S.A. de C.V.,VFGI563642TFD,riesgo_crediticio,bajo,28/06/2020,,activo,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0174,Comercializadora Beta S.A.,KYYK826076TSM,riesgo_crediticio,bajo,07/03/2019,,activo,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0175,Tecnologías Alfa S.A.P.I. de C.V.,DCQE1826186XA,litigio_activo,medio,04/03/2020,02/02/2021,resuelto,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0176,Industrias Nova S.A.,OIHE516193PTO,sancion_regulatoria,crítico,20/07/2021,,activo,Observaciones de autoridad regulatoria. Consultar área legal.
+WL-0177,Productos Veracruzana S. de R.L. de C.V.,LOGF23288565B,litigio_activo,medio,09/09/2022,28/07/2023,resuelto,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0178,Distribuidora Fuentes S.A.P.I. de C.V.,HQDQ57774358I,investigacion_fraude,alto,08/07/2021,17/04/2022,resuelto,Reporte de posibles irregularidades en declaración de valores asegurados.
+WL-0179,Distribuidora Mexica S. de R.L. de C.V.,AHNF000062B4P,riesgo_crediticio,bajo,02/10/2023,03/01/2025,resuelto,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0180,Distribuidora Regiomontana S.A. de C.V.,EFIR078070XN8,pago_incumplido,crítico,15/12/2020,,activo,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0181,Soluciones Guerrero S.A. de C.V.,DGZQ074389RKY,litigio_activo,medio,24/12/2024,,activo,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0182,Soluciones Azteca S.C.,FVDD397389OV6,litigio_activo,medio,12/05/2022,17/07/2023,resuelto,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0183,Agroindustrias Nacional S.A. de C.V.,RVIS415370S4U,litigio_activo,medio,02/08/2019,,activo,Demanda civil/mercantil en curso. Evaluar impacto en exposición asegurada.
+WL-0184,Constructora Lagunera S. de R.L. de C.V.,JSSX7396243GO,pago_incumplido,medio,06/10/2019,,activo,Prima vencida sin liquidar. Verificar estado antes de renovación.
+WL-0185,Constructora Bajío S.A.,XMZF335251A36,riesgo_crediticio,bajo,11/06/2019,,activo,Indicadores financieros deteriorados. Monitorear capacidad de pago.
+WL-0186,Productos Alfa S.C.,BTHZ272301IQD,persona_politicamente_expuesta,bajo,22/04/2023,10/07/2024,resuelto,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0187,Tecnologías Apex S.C.,TRGO830849YDV,persona_politicamente_expuesta,medio,12/07/2024,,activo,Titular o apoderado identificado como PEP. Proceso de debida diligencia activo.
+WL-0188,Grupo Azteca S.A.P.I. de C.V.,ETMM048936MZK,sancion_regulatoria,crítico,18/08/2023,,activo,Observaciones de autoridad regulatoria. Consultar área legal.

@@ -1,0 +1,443 @@
+{
+  "as_of_date": "2026-12-02",
+  "description": "Hand-verified ground truth from data/*.csv. Actions follow the documented decision matrix (README).",
+  "cases": [
+    {
+      "id": "G01",
+      "query": "PEMEX",
+      "category": "acronym + orphan watchlist id",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "FAMS000002A1",
+          "FNRC712719PIK"
+        ],
+        "action": "ESCALATE_COMPLIANCE",
+        "short_circuit": true,
+        "binding_flags": [
+          "WL-0001",
+          "WL-0002"
+        ],
+        "conflict_fields_contain": [
+          "WL-0002.client_id"
+        ]
+      },
+      "rationale": "PEMEX/Pemex share FNRC… in portfolio; WL-0002 uses watchlist-only id FAMS000002A1; WL-0001 active crítico sanción -> compliance"
+    },
+    {
+      "id": "G02",
+      "query": "petroleos mexicanos sa de cv",
+      "category": "casing/accents/suffix",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "FAMS000002A1",
+          "FNRC712719PIK"
+        ],
+        "action": "ESCALATE_COMPLIANCE",
+        "short_circuit": true,
+        "binding_flags": [
+          "WL-0001",
+          "WL-0002"
+        ]
+      },
+      "rationale": "same entity as G01 typed lower-case without accents"
+    },
+    {
+      "id": "G03",
+      "query": "Volaris",
+      "category": "trade name -> legal name",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "GLHZ273676BKQ"
+        ],
+        "action": "APPROVE_WITH_CONDITIONS",
+        "short_circuit": false,
+        "binding_flags": [
+          "WL-0006"
+        ],
+        "conflict_fields_contain": [
+          "WL-0006"
+        ]
+      },
+      "rationale": "Volaris is an alias of Controladora Vuela; WL-0006 resolved 2022 but note says resolved in 2023"
+    },
+    {
+      "id": "G04",
+      "query": "AEROVIAS DE MEXICO",
+      "category": "legal name, orphan resolved flag",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "FAMS000003A1",
+          "XVPV231412HB3"
+        ],
+        "action": "APPROVE_WITH_CONDITIONS",
+        "short_circuit": false,
+        "binding_flags": [
+          "WL-0003"
+        ],
+        "conflict_fields_contain": [
+          "WL-0003"
+        ]
+      },
+      "rationale": "WL-0003 resolved 2021 but note says regularized 2022; 1 disputed claim"
+    },
+    {
+      "id": "G05",
+      "query": "Grupo Elektra",
+      "category": "listed company, active high litigation",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "WSKU772009QAT"
+        ],
+        "action": "REFER_UNDERWRITER",
+        "short_circuit": false,
+        "binding_flags": [
+          "WL-0004"
+        ]
+      },
+      "rationale": "WL-0004 litigio activo alto -> refer"
+    },
+    {
+      "id": "G06",
+      "query": "TV Azteca",
+      "category": "orphan id, active medium sanction",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "FAMS000005A1",
+          "QFUH500787LCZ"
+        ],
+        "action": "APPROVE_WITH_CONDITIONS",
+        "short_circuit": false,
+        "binding_flags": [
+          "WL-0005"
+        ],
+        "conflict_fields_contain": [
+          "WL-0005.client_id"
+        ]
+      },
+      "rationale": "watchlist id differs from portfolio id; medio sanción -> conditions"
+    },
+    {
+      "id": "G07",
+      "query": "Banco Azteca",
+      "category": "orphan id, resolved fraud",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "FAMS000007A1",
+          "SDOY038041FJ7"
+        ],
+        "action": "APPROVE_WITH_CONDITIONS",
+        "short_circuit": false,
+        "binding_flags": [
+          "WL-0007"
+        ]
+      },
+      "rationale": "WL-0007 fraud investigation resolved 2024 without sanction"
+    },
+    {
+      "id": "G08",
+      "query": "Grupo Modelo",
+      "category": "PEP (medium) -> compliance",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "FAMS000008A1",
+          "TVGR496753UFD"
+        ],
+        "action": "ESCALATE_COMPLIANCE",
+        "short_circuit": false,
+        "binding_flags": [
+          "WL-0008"
+        ]
+      },
+      "rationale": "active PEP of any severity requires compliance approval"
+    },
+    {
+      "id": "G09",
+      "query": "Coppel",
+      "category": "resolved flag, date contradiction",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "FAMS000009A1",
+          "OWAB074063HTL"
+        ],
+        "action": "APPROVE_WITH_CONDITIONS",
+        "short_circuit": false,
+        "binding_flags": [
+          "WL-0009"
+        ],
+        "conflict_fields_contain": [
+          "WL-0009"
+        ]
+      },
+      "rationale": "resolved 2021 but note mentions 2022 delay"
+    },
+    {
+      "id": "G10",
+      "query": "Deacero",
+      "category": "active high credit risk",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "FBJE38215005G"
+        ],
+        "action": "REFER_UNDERWRITER",
+        "short_circuit": false,
+        "binding_flags": [
+          "WL-0010"
+        ]
+      },
+      "rationale": ""
+    },
+    {
+      "id": "G11",
+      "query": "SuKarne",
+      "category": "orphan id, medium fraud",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "FAMS000011A1",
+          "KDRQ415258YKB"
+        ],
+        "action": "APPROVE_WITH_CONDITIONS",
+        "short_circuit": false,
+        "binding_flags": [
+          "WL-0011"
+        ]
+      },
+      "rationale": ""
+    },
+    {
+      "id": "G12",
+      "query": "Jabali SA de CV",
+      "category": "missing accent, active high unpaid premium",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "HYSH7261280YW"
+        ],
+        "action": "REFER_UNDERWRITER",
+        "short_circuit": false,
+        "binding_flags": [
+          "WL-0012"
+        ]
+      },
+      "rationale": ""
+    },
+    {
+      "id": "G13",
+      "query": "Transportes Castillo SAPI",
+      "category": "homonym + legal form + state hint, critical",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "EOPU956416RGW"
+        ],
+        "action": "DECLINE",
+        "short_circuit": true,
+        "binding_flags": [
+          "WL-0020"
+        ]
+      },
+      "rationale": "18 ids share the name; SAPI + Nuevo León identifies EOPU…; crítico pago_incumplido -> decline",
+      "state": "Nuevo León"
+    },
+    {
+      "id": "G14",
+      "query": "Distribuidora Omega S.A.",
+      "category": "pure homonym",
+      "expected": {
+        "status": "AMBIGUOUS",
+        "client_ids_include": [
+          "APQG688370PFS",
+          "CLRO4208249YC"
+        ],
+        "action": "REFER_UNDERWRITER",
+        "short_circuit": false
+      },
+      "rationale": "11 different ClientIds in 6 states share the exact name; must not be merged"
+    },
+    {
+      "id": "G15",
+      "query": "Tecnologías Bajío",
+      "category": "homonym incl. 20% portfolio client",
+      "expected": {
+        "status": "AMBIGUOUS",
+        "client_ids_include": [
+          "TRXC402501XTH"
+        ],
+        "action": "REFER_UNDERWRITER",
+        "short_circuit": false
+      },
+      "rationale": "12 legal entities named Tecnologías Bajío (S.A. de C.V., S.C., S.A.P.I., S.A.)"
+    },
+    {
+      "id": "G16",
+      "query": "Tecnologias Bajio SACV",
+      "category": "dominant client via state hint",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "TRXC402501XTH"
+        ],
+        "action": "APPROVE_WITH_CONDITIONS",
+        "short_circuit": false,
+        "binding_flags": []
+      },
+      "rationale": "10,189 policies, 821 claims, 110 disputed (13%) -> conditions",
+      "state": "Tamaulipas"
+    },
+    {
+      "id": "G17",
+      "query": "Acme Widgets SA de CV",
+      "category": "net-new",
+      "expected": {
+        "status": "NOT_FOUND",
+        "client_ids": [],
+        "action": "REFER_UNDERWRITER",
+        "short_circuit": false,
+        "binding_flags": []
+      },
+      "rationale": ""
+    },
+    {
+      "id": "G18",
+      "query": "Grupo Bimbo",
+      "category": "clean client, industry missing",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "BTNM046670AVU"
+        ],
+        "action": "APPROVE",
+        "short_circuit": false,
+        "binding_flags": []
+      },
+      "rationale": ""
+    },
+    {
+      "id": "G19",
+      "query": "Deaccero",
+      "category": "typo",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "FBJE38215005G"
+        ],
+        "action": "REFER_UNDERWRITER",
+        "short_circuit": false,
+        "binding_flags": [
+          "WL-0010"
+        ]
+      },
+      "rationale": ""
+    },
+    {
+      "id": "G20",
+      "query": "Coca-Cola FEMSA",
+      "category": "similar-name separation",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "TOQI508692PKT"
+        ],
+        "client_ids_exclude": [
+          "JICW200824O4L"
+        ],
+        "action": "APPROVE",
+        "short_circuit": false,
+        "binding_flags": []
+      },
+      "rationale": "FEMSA (JICW…) is a different ClientId"
+    },
+    {
+      "id": "G21",
+      "query": "KOF",
+      "category": "ticker alias",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "TOQI508692PKT"
+        ],
+        "action": "APPROVE",
+        "short_circuit": false,
+        "binding_flags": []
+      },
+      "rationale": ""
+    },
+    {
+      "id": "G22",
+      "query": "Alpek",
+      "category": "active high litigation",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "IHZL946669JF7"
+        ],
+        "action": "REFER_UNDERWRITER",
+        "short_circuit": false,
+        "binding_flags": [
+          "WL-0168"
+        ]
+      },
+      "rationale": ""
+    },
+    {
+      "id": "G23",
+      "query": "Servicios Hidalgo S.A.P.I. de C.V.",
+      "category": "critical sanction",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "YAIZ606122H7D"
+        ],
+        "action": "ESCALATE_COMPLIANCE",
+        "short_circuit": true,
+        "binding_flags": [
+          "WL-0094"
+        ]
+      },
+      "rationale": "",
+      "state": "Ciudad de México"
+    },
+    {
+      "id": "G24",
+      "query": "BITAL",
+      "category": "abbreviation, medium litigation",
+      "expected": {
+        "status": "RESOLVED",
+        "client_ids": [
+          "ENCZ1414174YW"
+        ],
+        "action": "APPROVE_WITH_CONDITIONS",
+        "short_circuit": false,
+        "binding_flags": [
+          "WL-0089"
+        ]
+      },
+      "rationale": ""
+    },
+    {
+      "id": "G25",
+      "query": "Azteca",
+      "category": "alias shared by two legal entities",
+      "expected": {
+        "status": "AMBIGUOUS",
+        "client_ids_include": [
+          "SDOY038041FJ7",
+          "QFUH500787LCZ"
+        ],
+        "action": "REFER_UNDERWRITER",
+        "short_circuit": false
+      },
+      "rationale": "'Azteca' is a recorded alias of both Banco Azteca and TV Azteca"
+    }
+  ]
+}

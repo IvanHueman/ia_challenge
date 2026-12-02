@@ -24,7 +24,7 @@ uv run uw-agent lookup "PEMEX"
 Requirements: Python ≥ 3.11 and [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone <this repo> && cd chubb-uw-agent
+git clone https://github.com/IvanHueman/ia_challenge.git && cd ia_challenge
 uv sync --extra dev          # creates .venv from pyproject.toml / uv.lock
 cp .env.example .env         # optional: add GEMINI_API_KEY / TAVILY_API_KEY
 ```
